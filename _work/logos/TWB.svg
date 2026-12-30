@@ -1,0 +1,24 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_476_10)">
+<path d="M1.85864 0H26.0131L15.4591 4.85363C14.4644 5.3082 13.4697 5.3082 12.475 4.85363L1.85864 0Z" fill="url(#paint0_linear_476_10)"></path>
+<path d="M0 5.05524L6.31998 5.82507C9.13904 6.16966 11.2103 8.32887 11.5035 11.1883L13.2082 28L0 5.05524Z" fill="url(#paint1_linear_476_10)"></path>
+<path d="M27.934 5.05524L21.614 5.82507C18.795 6.16966 16.7237 8.32887 16.4305 11.1883L14.7258 28L27.934 5.05524Z" fill="url(#paint2_linear_476_10)"></path>
+</g>
+<defs>
+<linearGradient id="paint0_linear_476_10" x1="1.8953" y1="-6.94685" x2="26.0388" y2="-6.94685" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CDCDCD"></stop>
+<stop offset="1" stop-color="#E5E5E5"></stop>
+</linearGradient>
+<linearGradient id="paint1_linear_476_10" x1="7.58471" y1="12.3247" x2="12.64" y2="28" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D49A8E"></stop>
+<stop offset="1" stop-color="#E8C0B0"></stop>
+</linearGradient>
+<linearGradient id="paint2_linear_476_10" x1="20.8552" y1="12.3247" x2="14.9165" y2="28" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C8B998"></stop>
+<stop offset="1" stop-color="#F2E0B2"></stop>
+</linearGradient>
+<clipPath id="clip0_476_10">
+<rect width="28" height="28" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
